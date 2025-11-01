@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="Para">
+    </p>
+
+    <script>
+        function findmax()
+        {
+            var i
+            var max=0
+            for(i=0;i<arguments.length;i++)
+            {
+                if(arguments[i]>max)
+                {
+                    max=arguments[i]
+                }
+            }
+            document.getElementById("Para").innerHTML = "The maximum number is " + max
+        }
+        findmax(2,4,6,8,10,12,14,16,18,20)
+        document.write(Math.random())
+        document.write("<br>")
+        document.write(Math.random()*10)
+    </script>
+</body>
+</html>
